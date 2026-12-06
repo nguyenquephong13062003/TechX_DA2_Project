@@ -1,0 +1,10 @@
+﻿buoc,mo_ta,so_dong_anh_huong
+2,Xóa dòng lệch cột (ngay_tao không phải ngày),1
+3,Xóa bản ghi trùng hoàn toàn,1
+5,Dòng không có tên tư vấn viên → 'Chưa phân công',702
+6,ngay_tao: số dòng NULL (chưa phát sinh),0
+6,thoi_gian_chuyen_sang_tu_van: số dòng NULL (chưa phát sinh),15884
+6,thoi_gian_chuyen_sang_chot_sale: số dòng NULL (chưa phát sinh),12767
+8,Chốt sale trước ngày tư vấn (gắn cờ lỗi),161
+9,Dòng thuộc khách hàng đăng ký nhiều lần,715
+10,Ngoại lai thời gian chốt sale (> 75.3 ngày),653
